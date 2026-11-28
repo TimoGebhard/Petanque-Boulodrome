@@ -1,0 +1,13 @@
+Petanque-Offline-1.0 – Android und iPhone
+
+Alle Dateien gemeinsam in einem HTTPS-Webverzeichnis veröffentlichen (z.B. statisches Webhosting). Noch nicht veröffentlicht.
+Android: Adresse in Chrome öffnen, Menü ⋮, Zum Startbildschirm hinzufügen / App installieren.
+iPhone: Adresse in Safari öffnen, Teilen, Zum Home-Bildschirm, ggf. Als Web-App öffnen, Hinzufügen.
+Erstinstallation benötigt Internet. Nach erfolgreicher Zwischenspeicherung aller Dateien App im Flugmodus testen. Browserdaten nicht löschen.
+JSON-Sicherung vom bisherigen Gerät in der App laden. Geräte synchronisieren sich nicht automatisch.
+Interne Sicherung alle fünf Minuten bei aktiver App; automatischer Zugriff auf einen frei gewählten Ordner ist auf Smartphones meist nicht möglich. Manuell JSON exportieren.
+Keine APK oder IPA. Keine Installation aus dem App Store.
+
+
+Spieleranzeige auf zweitem Monitor
+Windows: Windows+P, Erweitern. In Rangliste oder Bahnübersicht den Button Zweiter Monitor wählen. Fenster auf zweiten Monitor ziehen, Vollbild anklicken (Esc beendet Vollbild). Automatischer Wechsel zeigt Bahnbelegung und Rangliste im 20-Sekunden-Takt. Die Bedienung bleibt im Hauptfenster. Beide Fenster und das Turnierprogramm geöffnet lassen. Pop-ups erlauben. Keine Synchronisation zwischen verschiedenen Geräten.
