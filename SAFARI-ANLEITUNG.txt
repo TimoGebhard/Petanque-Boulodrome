@@ -1,0 +1,7 @@
+Pétanque Offline – Safari für iPhone, iPad und Mac
+
+Alle Dateien dieses Ordners gemeinsam auf einen HTTPS-Webserver (z. B. GitHub Pages) hochladen. Die index.html gehört ins Hauptverzeichnis. Safari öffnen und die veröffentlichte Adresse aufrufen. Auf iPhone/iPad: Teilen > Zum Home-Bildschirm > Hinzufügen (falls angeboten: Als Web-App öffnen). App über das Symbol starten und die Offline-Funktion im Flugmodus testen.
+
+Spielerfoto: Kamerasymbol neben dem Namen wählen, Gerätekamera starten oder Gerätefoto aufnehmen. Safari den Kamerazugriff erlauben. USB-Kameras nur bei vom Betriebssystem bereitgestellter Videoquelle. GoPro HERO8: Kabel-/Dateiimport; WLAN-Auslösung experimentell und kann durch HTTPS/Safari blockiert sein. Keine direkte USB-Fernauslösung.
+
+Safari unterstützt die automatische Ordnerwahl nicht zuverlässig; interne Sicherung und manueller JSON-Export bleiben verfügbar. Während der Spielzeit App geöffnet halten. Externe Monitorfenster sind geräteabhängig. Keine automatische Synchronisierung zwischen Geräten. Vor Updates Daten sichern.
