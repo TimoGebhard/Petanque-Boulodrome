@@ -2,7 +2,7 @@ SPIELERFOTOS – UNIVERSALKAMERA
 
 1. Turnier > Teilnehmer, feste Mannschaften, gespeicherte Spieler oder Nachmeldungen > Foto.
 2. Live-Kamera: „Kamera starten“ und Browserfreigabe erteilen. Danach „Kameras suchen“, falls die Kamera noch nicht angezeigt wird. Eine Kamera (Gerätename, Front-/Rückkamera) wählen und „Kamera starten“ drücken. Bei Wechsel zuerst die andere Kamera wählen und erneut starten.
-3. Sobald die Vorschau erscheint, „Foto auslösen“ drücken. Die Live-Kamera schaltet sich ab und das Foto erscheint in der Vorschau. „Foto übernehmen“ drücken.
+3. Sobald die Vorschau erscheint, „Foto auslösen“ drücken. Die Live-Kamera schaltet sich ab und das Foto erscheint in der Vorschau. Mit den Reglern zuschneiden, vergrößern oder drehen. „Foto übernehmen“ drücken.
 4. Mobil: „Gerätefoto aufnehmen“ startet die native Fotoaufnahme, soweit das Gerät sie unterstützt. Alternativ „Foto / Datei hinzufügen“.
 5. Externe Kamera ohne Webcam-Modus: Foto an der Kamera aufnehmen, über Betriebssystem per USB/SD-Karte/AirDrop etc. in Fotos oder Dateien importieren und dann in der App auswählen.
 
@@ -13,3 +13,5 @@ Livezugriff benötigt einen unterstützten sicheren Kontext (HTTPS, localhost od
 Foto wird lokal verkleinert gespeichert, erscheint beim Namen in der App und in der Präsentationsansicht. Bereits gespeicherte Fotos bleiben nutzbar. Spielerdateien werden nicht automatisch zwischen Geräten synchronisiert. Fotos sind in JSON-Datensicherungen enthalten. Identische normalisierte Namen teilen ein Foto; bei Namensgleichheit unterscheidbare Namen verwenden. Nur Fotos mit Zustimmung des Spielers verwenden.
 
 Kamera-API mit simulierten Geräten getestet; keine physischen Geräte oder Windows-Startskripte praktisch getestet.
+
+ZWEITER MONITOR: In der Fotomaske „Livebild anzeigen“ oder „Spielerfoto anzeigen“ wählen. Pop-ups erlauben, das Fenster auf den zweiten Bildschirm ziehen und ggf. Vollbild wählen. Keine zweite Kamera-Freigabe erforderlich: das gleiche Livebild wird angezeigt. Fotoauslösung, Auswahl und Bearbeitung bleiben im Hauptfenster. Livebild wechselt bei Aufnahme automatisch auf das Foto. Schließen der Fotomaske beendet den Kamerazugriff und stellt die vorherige Turnieranzeige wieder her. Getrennte Fenster und externe Bildschirme sind vom Browser und Betriebssystem abhängig.
