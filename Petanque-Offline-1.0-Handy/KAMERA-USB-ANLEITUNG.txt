@@ -1,0 +1,4 @@
+UNIVERSALKAMERA / USB
+
+Kamera verbinden und als Webcam am Gerät aktivieren, sofern unterstützt. In der App Spielerfoto > Kamera starten > Kameras suchen > gewünschte Kamera auswählen > Kamera starten > Foto auslösen > Foto übernehmen. Keine Mikrofonfreigabe erforderlich. Wenn die Kamera nicht als Webcam erscheint, die aufgenommene Bilddatei über das Betriebssystem übertragen und mit „Foto / Datei hinzufügen“ importieren.
+Siehe FOTO-ANLEITUNG.txt für Voraussetzungen. USB allein ermöglicht keine beliebige Kamerasteuerung.

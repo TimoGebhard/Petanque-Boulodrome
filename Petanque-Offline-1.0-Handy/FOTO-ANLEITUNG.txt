@@ -1,0 +1,15 @@
+SPIELERFOTOS – UNIVERSALKAMERA
+
+1. Turnier > Teilnehmer, feste Mannschaften, gespeicherte Spieler oder Nachmeldungen > Foto.
+2. Live-Kamera: „Kamera starten“ und Browserfreigabe erteilen. Danach „Kameras suchen“, falls die Kamera noch nicht angezeigt wird. Eine Kamera (Gerätename, Front-/Rückkamera) wählen und „Kamera starten“ drücken. Bei Wechsel zuerst die andere Kamera wählen und erneut starten.
+3. Sobald die Vorschau erscheint, „Foto auslösen“ drücken. Die Live-Kamera schaltet sich ab und das Foto erscheint in der Vorschau. „Foto übernehmen“ drücken.
+4. Mobil: „Gerätefoto aufnehmen“ startet die native Fotoaufnahme, soweit das Gerät sie unterstützt. Alternativ „Foto / Datei hinzufügen“.
+5. Externe Kamera ohne Webcam-Modus: Foto an der Kamera aufnehmen, über Betriebssystem per USB/SD-Karte/AirDrop etc. in Fotos oder Dateien importieren und dann in der App auswählen.
+
+Keine direkte Fernsteuerung von beliebigen Kameras. Ein Handy per USB allein wird nicht automatisch als Webcam erkannt. Betriebssystem, Kamera und Browser müssen die Videoquelle bereitstellen. Auf Mac kann ein kompatibles iPhone über die Apple-Funktion „Integrationskamera“ als Webcam erscheinen; nach Einrichtung wählbar, wenn Safari die Quelle freigibt. Android-Geräte mit unterstütztem Webcam-Modus können entsprechend als Videoquelle erscheinen. Bei GoPro HERO8 oder älteren Kameras: kompatibler Webcam-Modus/Treiber erforderlich; sonst Dateiimport. Keine Anfrage an GoPro-WLAN oder Hersteller-Server.
+
+Livezugriff benötigt einen unterstützten sicheren Kontext (HTTPS, localhost oder unterstützte lokale HTML-Datei) und Kameraerlaubnis. Bei Problemen Browser- und Betriebssystem-Freigaben prüfen, andere Kamera-Apps schließen oder Fotoimport verwenden. Auf iPhone/iPad die native Gerätefoto-Option nutzen, falls Livezugriff eingeschränkt ist.
+
+Foto wird lokal verkleinert gespeichert, erscheint beim Namen in der App und in der Präsentationsansicht. Bereits gespeicherte Fotos bleiben nutzbar. Spielerdateien werden nicht automatisch zwischen Geräten synchronisiert. Fotos sind in JSON-Datensicherungen enthalten. Identische normalisierte Namen teilen ein Foto; bei Namensgleichheit unterscheidbare Namen verwenden. Nur Fotos mit Zustimmung des Spielers verwenden.
+
+Kamera-API mit simulierten Geräten getestet; keine physischen Geräte oder Windows-Startskripte praktisch getestet.
