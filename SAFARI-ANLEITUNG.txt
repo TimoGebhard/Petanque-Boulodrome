@@ -2,6 +2,19 @@ Pétanque Offline – Safari für iPhone, iPad und Mac
 
 Alle Dateien dieses Ordners gemeinsam auf einen HTTPS-Webserver (z. B. GitHub Pages) hochladen. Die index.html gehört ins Hauptverzeichnis. Safari öffnen und die veröffentlichte Adresse aufrufen. Auf iPhone/iPad: Teilen > Zum Home-Bildschirm > Hinzufügen (falls angeboten: Als Web-App öffnen). App über das Symbol starten und die Offline-Funktion im Flugmodus testen.
 
-Spielerfoto: Kamerasymbol neben dem Namen wählen, Gerätekamera starten oder Gerätefoto aufnehmen. Safari den Kamerazugriff erlauben. USB-Kameras nur bei vom Betriebssystem bereitgestellter Videoquelle. GoPro HERO8: Kabel-/Dateiimport; WLAN-Auslösung experimentell und kann durch HTTPS/Safari blockiert sein. Keine direkte USB-Fernauslösung.
+Spielerfoto: Live-Kamera auswählen oder direkt am iPhone/iPad „Gerätefoto aufnehmen“ nutzen. Mit „Foto / Datei hinzufügen“ kann auch ein übertragenes Foto ausgewählt werden. Externe Kameras nur bei verfügbarer Webcam-Videoquelle; siehe FOTO-ANLEITUNG.txt.
 
 Safari unterstützt die automatische Ordnerwahl nicht zuverlässig; interne Sicherung und manueller JSON-Export bleiben verfügbar. Während der Spielzeit App geöffnet halten. Externe Monitorfenster sind geräteabhängig. Keine automatische Synchronisierung zwischen Geräten. Vor Updates Daten sichern.
+
+UPDATE DES VORHANDENEN GITHUB-PAGES-PROJEKTS
+
+1. Vor dem Update in der App „Daten sichern“ wählen.
+2. Dieses ZIP in der Dateien-App entpacken.
+3. Im bestehenden GitHub-Repository Petanque-Boulodrome auf Code > Add file > Upload files gehen.
+4. Die Dateien innerhalb des entpackten Ordners auswählen, nicht die ZIP-Datei oder den Ordner. Wichtig: mindestens index.html und sw.js ersetzen.
+5. Commit changes wählen; bestehende Pages-Einstellungen beibehalten.
+6. Nach der Veröffentlichung die bisherige Webadresse in Safari neu laden. Eine bereits geöffnete Home-Bildschirm-Web-App vollständig schließen und erneut öffnen. Gegebenenfalls nach kurzer Wartezeit wiederholen. Keine Browserdaten löschen.
+7. Offlinebetrieb im Flugmodus prüfen.
+
+Nachmeldung während des Turniers: Unter Bahnen „Spieler nachmelden“ wählen, Namen eintragen oder aus der Liste auswählen, und „Für nächste Runde anmelden“ drücken. Die laufende Runde bleibt unverändert. Die Nachmeldung wird lokal gesichert und fließt in die nächste Auslosung ein. Keine rückwirkenden Punkte. Bei festen Teams warten einzelne neue Spieler auf weitere Nachmeldungen, bis ein vollständiges neues Team entsteht.
+\nBuchholz und Feinbuchholz: Das Erklärfeld steht unter den Begegnungen in der Spieleranzeige (auch kombinierte Ansicht) sowie unter der Rangliste. Die Wertungsregeln bleiben unverändert.\n

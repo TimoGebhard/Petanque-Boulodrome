@@ -1,8 +1,4 @@
-KAMERA – USB UND GERÄTEKAMERA
-1. Spielerfoto öffnen, Gewählte Kamera starten, Zugriff erlauben.
-2. Kameraliste aktualisieren; erkannte Videoquelle wählen und erneut starten. Foto auslösen, Foto übernehmen.
-3. iPhone/iPad direkt: Rück- oder Frontkamera, alternativ Gerätefoto aufnehmen.
-4. iPhone/iPad am PC: USB allein genügt nicht; eine vom Betriebssystem bereitgestellte Videoquelle ist erforderlich.
-5. GoPro HERO8/älter: USB-Fotoimport über Betriebssystem oder SD-Karte; direkte Auslösung nur bei verfügbarer Webcam-Videoquelle (Standbild aus Videostream, kein GoPro-Fotomodus). WLAN-Funktion bleibt experimentell.
-6. Browser-Kamerazugriff benötigt einen unterstützten sicheren Kontext (HTTPS oder ggf. lokale Datei) und Berechtigung.
-Keine Hardwaretests durchgeführt.
+UNIVERSALKAMERA / USB
+
+Kamera verbinden und als Webcam am Gerät aktivieren, sofern unterstützt. In der App Spielerfoto > Kamera starten > Kameras suchen > gewünschte Kamera auswählen > Kamera starten > Foto auslösen > Foto übernehmen. Keine Mikrofonfreigabe erforderlich. Wenn die Kamera nicht als Webcam erscheint, die aufgenommene Bilddatei über das Betriebssystem übertragen und mit „Foto / Datei hinzufügen“ importieren.
+Siehe FOTO-ANLEITUNG.txt für Voraussetzungen. USB allein ermöglicht keine beliebige Kamerasteuerung.
