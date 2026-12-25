@@ -1,0 +1,12 @@
+BUCHHOLZ UND FEINBUCHHOLZ – EXAKTE WERTUNG
+
+1. Siegzahl: Alle gespeicherten gewerteten Ergebnisse bis zur aktuellen Runde auswerten. Sieg = 1, Niederlage = 0. Die Differenz ist eigene Punktzahl minus gegnerische Punktzahl.
+2. Buchholz (BH): Für jede gewertete Begegnung die aktuelle Gesamtsiegzahl des Gegners addieren. Auch ein Gegner, gegen den verloren wurde, zählt. Ein wiederholter Gegner zählt pro Begegnung.
+3. Feinbuchholz (FBH): Erst nachdem die BH aller Teilnehmer berechnet wurden, für jede gewertete Begegnung die aktuellen BH des Gegners addieren.
+4. Bei festen Mannschaften zählt der Gegner als genau eine Mannschaft, bei Tête-à-tête als ein Spieler. Bei wechselnden Teams gilt pro Begegnung der Mittelwert der Gegnerwerte. Beispiel: Siegerzahlen 2, 1, 1 einer Triplette ergeben 4/3 BH. Intern BH in Sechsteln (Nenner 6) und FBH in Sechsunddreißigsteln (Nenner 36); somit exakt auch bei Dritteln. Anzeige als gekürzte Brüche und Rangfolge ohne Rundung.
+5. Freilos: wie zuvor 13:7, ein Sieg, +6 Differenz, null eigene BH/FBH für diese Begegnung. Dieser Sieg zählt zur Gesamt-Siegzahl und damit auch für tatsächliche Gegner.
+6. Nicht gewertete Spiele und frühere Runden ohne Teilnahme zählen nicht. Nach Ergebniskorrekturen und Wiederherstellungen automatisch aus allen gespeicherten Resultaten neu berechnen. Ergebnisse sind die maßgebliche Datenquelle der Sicherungen.
+7. Sortierung: Siege > BH > FBH > Differenz; vollständiger Gleichstand alphabetisch angezeigt. Rangliste > Buchholz-Nachweis je Teilnehmer zeigt den Beitrag jedes Gegners pro Runde. CSV enthält zusätzlich die ganzzahligen Zähler und Nenner zur exakten Prüfung (Dezimalspalten sind gerundete Darstellungen).
+
+Grundlagen feste Teams/Tête-à-tête: Bayerischer Pétanque Verband, Schweizer System mit Wertung nach Buchholzpunkten (BH) und Feinbuchholzpunkten (FBH), inkl. Freilos 13:7. Die Mittelwert-Erweiterung für wechselnde Spieler ist die eigene Turnierregel dieser App. Andere Verbände können abweichende Freilos-/Sortierregeln haben.
+https://www.petanque-bayern.de/files/0010_Allgemeine%20Informationen/Verband/Dokumente/Schweizer%20System.pdf
