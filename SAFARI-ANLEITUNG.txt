@@ -1,4 +1,4 @@
-Pétanque Offline – Safari für iPhone, iPad und Mac
+Petanque Event – Safari für iPhone, iPad und Mac
 
 Alle Dateien dieses Ordners gemeinsam auf einen HTTPS-Webserver (z. B. GitHub Pages) hochladen. Die index.html gehört ins Hauptverzeichnis. Safari öffnen und die veröffentlichte Adresse aufrufen. Auf iPhone/iPad: Teilen > Zum Home-Bildschirm > Hinzufügen (falls angeboten: Als Web-App öffnen). App über das Symbol starten und die Offline-Funktion im Flugmodus testen.
 

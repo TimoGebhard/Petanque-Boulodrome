@@ -1,4 +1,4 @@
-Petanque-Offline-1.0 – Android und iPhone
+Petanque Event – Android und iPhone
 
 Alle Dateien gemeinsam in einem HTTPS-Webverzeichnis veröffentlichen (z.B. statisches Webhosting). 
 Android: Adresse in Chrome öffnen, Menü ⋮, Zum Startbildschirm hinzufügen / App installieren.
