@@ -1,6 +1,6 @@
 {
-  "name": "Petanque-Offline-1.0",
-  "short_name": "Pétanque",
+  "name": "Petanque Event",
+  "short_name": "Petanque Event",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
